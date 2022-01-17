@@ -16,6 +16,18 @@ v1.1.X预研发功能：
 - 优化参数配置，预加入DingTalk消息体配置
 - 打包制作.exe文件或者一键式部署（具体部署方式以发布版本功能为准）
 
-### 效果图
+> ### 效果图
 
 <img src="http://pygo2.top/images/result.jpg" width = "350" height = "450" alt="图片名称" align=center />
+
+
+> ### 联系方式
+
+* ***Github:*** https://github.com/GIS90
+* ***Email:*** gaoming971366@163.com
+* ***Blog:*** http://pygo2.top
+* ***WeChat:*** PyGo90
+
+
+**Enjoy the good life everyday！！!**  
+**Life is short, I use python.**
